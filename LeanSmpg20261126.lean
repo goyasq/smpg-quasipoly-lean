@@ -7,3 +7,5 @@ import LeanSmpg20261126.BaseCases
 import LeanSmpg20261126.Lemma41
 import LeanSmpg20261126.Theorem32
 import LeanSmpg20261126.Termination
+import LeanSmpg20261126.Sec4
+import LeanSmpg20261126.Theorem11

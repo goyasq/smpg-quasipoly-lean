@@ -27,3 +27,8 @@
 'SMPG.theorem32_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.stab_dec' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.Bv_dec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.lemma42' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.shrink_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.final_decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.width_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.theorem11_correct' depends on axioms: [propext, Classical.choice, Quot.sound]

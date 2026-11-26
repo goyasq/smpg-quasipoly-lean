@@ -28,3 +28,8 @@ import LeanSmpg20261126
 #print axioms SMPG.theorem32_complete
 #print axioms SMPG.stab_dec
 #print axioms SMPG.Bv_dec
+#print axioms SMPG.lemma42
+#print axioms SMPG.shrink_exists
+#print axioms SMPG.final_decision
+#print axioms SMPG.width_drop
+#print axioms SMPG.theorem11_correct
