@@ -85,3 +85,4 @@ import LeanSmpg20261126
 #print axioms SMPG.Game.positional_follow
 #print axioms SMPG.Game.EMP_bound
 #check @SMPG.Game.val_eq_G
+#print axioms SMPG.Game.theorem11_literal
