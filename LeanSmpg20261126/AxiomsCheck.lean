@@ -24,3 +24,7 @@ import LeanSmpg20261126
 #print axioms SMPG.lemma41
 #print axioms SMPG.theorem32
 #print axioms SMPG.guar_to_box
+#print axioms SMPG.exists_run
+#print axioms SMPG.theorem32_complete
+#print axioms SMPG.stab_dec
+#print axioms SMPG.Bv_dec

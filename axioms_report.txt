@@ -23,3 +23,7 @@
 'SMPG.lemma41' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.theorem32' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.guar_to_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.exists_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.theorem32_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.stab_dec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.Bv_dec' depends on axioms: [propext, Classical.choice, Quot.sound]
