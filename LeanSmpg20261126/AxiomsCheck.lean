@@ -36,3 +36,8 @@ import LeanSmpg20261126
 #print axioms SMPG.DiscMap.exists_fixed
 #print axioms SMPG.Game.toDiscMap
 #print axioms SMPG.Game.scaled
+#print axioms SMPG.cn_mul
+#print axioms SMPG.cn_det_le_col
+#print axioms SMPG.eq29
+#print axioms SMPG.ev_tail
+#print axioms SMPG.blackwell_poly

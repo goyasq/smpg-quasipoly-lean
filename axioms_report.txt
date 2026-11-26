@@ -35,3 +35,8 @@
 'SMPG.DiscMap.exists_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.Game.toDiscMap' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.Game.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.cn_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.cn_det_le_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.eq29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.ev_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.blackwell_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
