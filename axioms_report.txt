@@ -47,3 +47,7 @@
 'SMPG.Game.theorem11_full' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.Game.fixed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.lemma22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.lemma23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.MDiff.orth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.MDiff.second_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.MDiff.ae_eventually_sq' depends on axioms: [propext, Classical.choice, Quot.sound]

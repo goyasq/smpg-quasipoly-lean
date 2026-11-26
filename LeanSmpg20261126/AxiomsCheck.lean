@@ -49,3 +49,7 @@ import LeanSmpg20261126
 #print axioms SMPG.Game.theorem11_full
 #print axioms SMPG.Game.fixed_bound
 #print axioms SMPG.lemma22
+#print axioms SMPG.lemma23
+#print axioms SMPG.MDiff.orth
+#print axioms SMPG.MDiff.second_moment
+#print axioms SMPG.MDiff.ae_eventually_sq
