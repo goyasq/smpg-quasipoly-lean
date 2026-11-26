@@ -1,12 +1,24 @@
-import LeanSmpg20261126.Section3Basic
-import LeanSmpg20261126.Section24Arith
+import LeanSmpg20261126
 #print axioms SMPG.comparison
 #print axioms SMPG.box_iteration
 #print axioms SMPG.transl_plus
 #print axioms SMPG.transl_minus
 #print axioms SMPG.lemma36_plus
+#print axioms SMPG.lemma36_minus
 #print axioms SMPG.reweight_lt_one
 #print axioms SMPG.poly_sign
 #print axioms SMPG.B_decreases
 #print axioms SMPG.final_rule
 #print axioms SMPG.shrink_step
+#print axioms SMPG.peak_step
+#print axioms SMPG.downward_pass_plus
+#print axioms SMPG.eq315
+#print axioms SMPG.zpeak_step
+#print axioms SMPG.upward_pass_minus
+#print axioms SMPG.eq317_of_eq315
+#print axioms SMPG.eq318
+#print axioms SMPG.induction_step
+#print axioms SMPG.mass_base
+#print axioms SMPG.width_base
+#print axioms SMPG.width_base_general
+#print axioms SMPG.lemma41
