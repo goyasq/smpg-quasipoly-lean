@@ -22,3 +22,5 @@ import LeanSmpg20261126
 #print axioms SMPG.width_base
 #print axioms SMPG.width_base_general
 #print axioms SMPG.lemma41
+#print axioms SMPG.theorem32
+#print axioms SMPG.guar_to_box

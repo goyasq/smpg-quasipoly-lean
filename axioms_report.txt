@@ -21,3 +21,5 @@
 'SMPG.width_base' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.width_base_general' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.lemma41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.theorem32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.guar_to_box' depends on axioms: [propext, Classical.choice, Quot.sound]
