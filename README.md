@@ -47,12 +47,16 @@ lake env lean LeanSmpg20261126/AxiomsCheck.lean   # 打印每条定理依赖的�
 | `Complexity.lean` | Lemma 3.4 推进长度 `down_pass_length`（≤512n）、`up_pass_length`（≤1024n）；递推界 `callF_rec`、`calls_bound` |
 | `CallCount.lean` | 带计数的 Procedure L `LRunN`（`toLRun`）；调用总数 `LRunN.calls`；`Bv_uniform_le` |
 | `TotalCalls.lean` | 整个算法的调用总数 `ShrinkN.total_calls` ≤ 128·d₀·(d₀+1)(1+(d₀+1)(1536n+3))^{6(log₂n+1)} |
-| `MainTheorem.lean` | **总定理** `Game.main_theorem`：G 是值，且算法对任何博弈都结束、输出恰好是 {G ≥ 0} |
+| `MainTheorem.lean` | 总定理 `Game.main_theorem`：G 是值，且算法对任何博弈都结束、输出恰好是 {G ≥ 0} |
+| `PlayGeneral.lean` | 任意（依赖历史、可随机的）策略对的对局构造 `legal_play`；位置策略的跟随 `positional_follow` |
+| `Behavioral.lean` | 行为策略 `Strat`、策略对诱导的测度 `prof`、论文原样的值 `val = sup_σ inf_τ E[liminf]`；`Game.val_eq_G`：val = G |
+| `FinalTheorem.lean` | **Theorem 1.1 正确性字面版** `Game.theorem11_literal`：用论文常数运行缩盒循环，运行存在，且输出 A'_i ≥ −8K ⇔ val(i) ≥ 0 |
+| `ExistsRunN.lean` | 计数版运行存在 `exists_runN'`、`shrinkN_exists`；`total_calls_exists`（调用次数上界对真实存在的运行成立） |
 
 ## 没有形式化的部分
 
 - 每次调用的位运算开销、位长与图灵机模型（§4.3 后半）。调用总次数已形式化（`TotalCalls.lean`）。
-- 一般（依赖历史、带随机）行为策略对应的对局的构造；位置策略对已构造（`PlayExists.lean`）。值作为 sup inf 的形式定义。
+- 把调用次数上界换算成 `2^{O((log L)²)}`（需要 d₀ = O((L+2)²)、n ≤ L，初等估算，只在注释里）。
 
 ## 建模约定
 
