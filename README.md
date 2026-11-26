@@ -2,7 +2,9 @@
 
 论文：*Turn-Based Stochastic Mean-Payoff Games in Deterministic Quasipolynomial Time*（OpenAI，2026-10-05，openai/math 仓库 preprints/Turn-Based-Stochastic-Mean-Payoff-Games-in-Deterministic-Quasipolynomial-Time-October-5-2026）。
 
-2026-11-26 夜间自动完成（非人工）。Lean 4.37.0-rc1 + Mathlib（见 `lean-toolchain`、`lake-manifest.json`）。
+2026-11-26 用 AI 辅助完成形式化，本人核对陈述与论文的对应关系；代码由 Lean 编译器逐步检查。Lean 4.37.0-rc1 + Mathlib（见 `lean-toolchain`、`lake-manifest.json`）。
+
+**English summary.** A Lean 4 + Mathlib formalization of the correctness of the paper's algorithm (Sections 2–4, including the literal value definition over behavioural strategies: `Game.theorem11_literal`) and of the quasipolynomial bound on the number of calls of Procedure L (`Game.theorem11_combined`, `calls_quasipoly`). All theorems depend only on `propext`, `Classical.choice`, `Quot.sound`; no `sorry` (see `axioms_report.txt`). Not formalized: the bit cost of each call / Turing-machine model (second half of §4.3). Written with AI assistance; statement correspondence checked by the author.
 
 ## 复现
 
