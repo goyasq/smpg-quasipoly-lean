@@ -9,7 +9,7 @@ records the total number of calls of `L`. Each loop step moves to the next permi
 the potential `128 d + (h - 128)` drops by exactly one: at most `128 d₀` steps (Lemma 4.2).
 Combined with `LRunN.calls` and `Bv_uniform_le`:
 
-  total calls `≤ (128 d₀ + 1) · (d₀ + 1) · (1 + (d₀ + 1)(1536 n + 3))^{6 (log₂ n + 1)}`.
+  total calls `≤ 128 d₀ · (d₀ + 1) · (1 + (d₀ + 1)(1536 n + 3))^{6 (log₂ n + 1)}`.
 
 With `d₀ = O((L+2)²)` and `n ≤ L` this is `2^{O((log L)²)}` — the quasipolynomial count of
 Theorem 1.1. (The polynomial bit cost of each individual call is not formalized.)

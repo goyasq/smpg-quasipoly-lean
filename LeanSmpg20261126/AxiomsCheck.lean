@@ -86,3 +86,5 @@ import LeanSmpg20261126
 #print axioms SMPG.Game.EMP_bound
 #check @SMPG.Game.val_eq_G
 #print axioms SMPG.Game.theorem11_literal
+#print axioms SMPG.exists_runN'
+#print axioms SMPG.total_calls_exists

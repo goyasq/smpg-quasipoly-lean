@@ -44,6 +44,26 @@
 'SMPG.PairData.cramer_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.Game.pair_fixed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.ev_same_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SMPG.Game.thm21_det : ∀ {n : ℕ} (G : SMPG.Game n),
+  0 < n →
+    ∀ (W : ℤ),
+      0 ≤ W →
+        (∀ (i : Fin n) (e : Fin (G.deg i)), |G.w i e| ≤ W) →
+          ∀ (Q : ℤ),
+            0 < Q →
+              ∀ (qz : (i : Fin n) → Fin (G.deg i) → ℤ),
+                (∀ (i : Fin n) (e : Fin (G.deg i)), 0 ≤ qz i e) →
+                  (∀ (i : Fin n), G.kind i = 2 → ∑ e, qz i e = Q) →
+                    (∀ (i : Fin n) (e : Fin (G.deg i)), G.kind i = 2 → ↑(qz i e) = ↑Q * ↑(G.p i e)) →
+                      ∀ (H : ℝ),
+                        (↑W + 4) * ↑(↑n.factorial * (Q * (3 + W)) ^ n) ≤ H →
+                          ∃ Gv,
+                            (∀ (i : Fin n), |Gv i| ≤ ↑W) ∧
+                              (∀ (i : Fin n), Gv i = 0 ∨ 1 / ↑(↑n.factorial * (Q * (3 + W)) ^ n) ≤ |Gv i|) ∧
+                                ∀ (u : ℝ),
+                                  0 < u →
+                                    u ≤ 1 / (2 * H) →
+                                      ∀ (v : Fin n → ℝ), G.f u v = v → ∀ (i : Fin n), |v i - Gv i| ≤ 2 * H * u
 'SMPG.Game.theorem11_full' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.Game.fixed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.lemma22' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -82,3 +102,25 @@
 'SMPG.Game.legal_play' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.Game.positional_follow' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.Game.EMP_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SMPG.Game.val_eq_G : ∀ {n : ℕ} (G : SMPG.Game n),
+  0 < n →
+    ∀ (W : ℤ),
+      0 ≤ W →
+        (∀ (i : Fin n) (e : Fin (G.deg i)), |G.w i e| ≤ W) →
+          ∀ (Q : ℤ),
+            0 < Q →
+              ∀ (qz : (i : Fin n) → Fin (G.deg i) → ℤ),
+                (∀ (i : Fin n) (e : Fin (G.deg i)), 0 ≤ qz i e) →
+                  (∀ (i : Fin n), G.kind i = 2 → ∑ e, qz i e = Q) →
+                    (∀ (i : Fin n) (e : Fin (G.deg i)), G.kind i = 2 → ↑(qz i e) = ↑Q * ↑(G.p i e)) →
+                      ∀ (H : ℝ),
+                        (↑W + 4) * ↑(↑n.factorial * (Q * (3 + W)) ^ n) ≤ H →
+                          ∃ Gv,
+                            (∀ (u : ℝ),
+                                0 < u →
+                                  u ≤ 1 / (2 * H) →
+                                    ∀ (v : Fin n → ℝ), G.f u v = v → ∀ (i : Fin n), |v i - Gv i| ≤ 2 * H * u) ∧
+                              ∀ (i : Fin n), G.val W i = Gv i
+'SMPG.Game.theorem11_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.exists_runN'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.total_calls_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
