@@ -88,3 +88,6 @@ import LeanSmpg20261126
 #print axioms SMPG.Game.theorem11_literal
 #print axioms SMPG.exists_runN'
 #print axioms SMPG.total_calls_exists
+#print axioms SMPG.quasi_bound
+#print axioms SMPG.d0_bound
+#print axioms SMPG.calls_quasipoly

@@ -1,4 +1,4 @@
-# Lean 形式化：随机均值博弈的确定性准多项式算法（正确性全文 + 复杂度组合核心）
+# Lean 形式化：随机均值博弈的确定性准多项式算法（正确性全文 + 调用次数的准多项式界）
 
 论文：*Turn-Based Stochastic Mean-Payoff Games in Deterministic Quasipolynomial Time*（OpenAI，2026-10-05，openai/math 仓库 preprints/Turn-Based-Stochastic-Mean-Payoff-Games-in-Deterministic-Quasipolynomial-Time-October-5-2026）。
 
@@ -51,12 +51,12 @@ lake env lean LeanSmpg20261126/AxiomsCheck.lean   # 打印每条定理依赖的�
 | `PlayGeneral.lean` | 任意（依赖历史、可随机的）策略对的对局构造 `legal_play`；位置策略的跟随 `positional_follow` |
 | `Behavioral.lean` | 行为策略 `Strat`、策略对诱导的测度 `prof`、论文原样的值 `val = sup_σ inf_τ E[liminf]`；`Game.val_eq_G`：val = G |
 | `FinalTheorem.lean` | **Theorem 1.1 正确性字面版** `Game.theorem11_literal`：用论文常数运行缩盒循环，运行存在，且输出 A'_i ≥ −8K ⇔ val(i) ≥ 0 |
+| `Quasipoly.lean` | 调用次数 ≤ 2^{12k²+68k+7}，k = log₂(d₀+n+2)+1（`quasi_bound`, `calls_quasipoly`）；输入长度 L 下 d₀ = 8L²+4L+19 足够（`d0_bound`）——即 2^{O((log L)²)} |
 | `ExistsRunN.lean` | 计数版运行存在 `exists_runN'`、`shrinkN_exists`；`total_calls_exists`（调用次数上界对真实存在的运行成立） |
 
 ## 没有形式化的部分
 
 - 每次调用的位运算开销、位长与图灵机模型（§4.3 后半）。调用总次数已形式化（`TotalCalls.lean`）。
-- 把调用次数上界换算成 `2^{O((log L)²)}`（需要 d₀ = O((L+2)²)、n ≤ L，初等估算，只在注释里）。
 
 ## 建模约定
 

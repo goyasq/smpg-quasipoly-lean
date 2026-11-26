@@ -124,3 +124,6 @@
 'SMPG.Game.theorem11_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.exists_runN'' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.total_calls_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.quasi_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.d0_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.calls_quasipoly' depends on axioms: [propext, Classical.choice, Quot.sound]
