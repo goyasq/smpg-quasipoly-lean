@@ -78,3 +78,5 @@ import LeanSmpg20261126
 #print axioms SMPG.up_pass_length
 #print axioms SMPG.calls_bound
 #print axioms SMPG.callF_rec
+#print axioms SMPG.ShrinkN.total_calls
+#print axioms SMPG.ShrinkN.toShrink

@@ -76,3 +76,5 @@
 'SMPG.up_pass_length' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.calls_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.callF_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.ShrinkN.total_calls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.ShrinkN.toShrink' depends on axioms: [propext, Classical.choice, Quot.sound]
