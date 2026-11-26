@@ -41,3 +41,8 @@ import LeanSmpg20261126
 #print axioms SMPG.eq29
 #print axioms SMPG.ev_tail
 #print axioms SMPG.blackwell_poly
+#print axioms SMPG.Game.thm21_det
+#print axioms SMPG.PairData.cramer_fixed
+#print axioms SMPG.Game.pair_fixed_bound
+#print axioms SMPG.ev_same_sign
+#check @SMPG.Game.thm21_det
