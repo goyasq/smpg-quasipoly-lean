@@ -1,4 +1,4 @@
-# Lean 形式化：随机均值博弈的确定性准多项式算法（第 3、4 节）
+# Lean 形式化：随机均值博弈的确定性准多项式算法（正确性部分全文）
 
 论文：*Turn-Based Stochastic Mean-Payoff Games in Deterministic Quasipolynomial Time*（OpenAI，2026-10-05，openai/math 仓库 preprints/Turn-Based-Stochastic-Mean-Payoff-Games-in-Deterministic-Quasipolynomial-Time-October-5-2026）。
 
@@ -29,12 +29,24 @@ lake env lean LeanSmpg20261126/AxiomsCheck.lean   # 打印每条定理依赖的�
 | `Lemma41.lean` | Lemma 4.1 `lemma41` |
 | `Sec4.lean` | §4.2 缩盒循环 `Shrink`、Lemma 4.2 `lemma42`、终止 `shrink_exists`、(4.9)–(4.11) `final_decision` |
 | `Theorem11.lean` | Theorem 1.1 正确性（以第 2 节的 (2.6) 和值间隙为前提）`theorem11_correct` |
-| `GameOp.lean` | 博弈折扣算子满足 (3.1)（`Game.toDiscMap`, `Game.scaled`）；Banach 不动点 `DiscMap.exists_fixed` |
+| `GameOp.lean` | 博弈模型与折扣算子 `f_u`（2.2），满足 (3.1)（`Game.toDiscMap`, `Game.scaled`）；Banach 不动点 `DiscMap.exists_fixed` |
+| `Sec2Coef.lean` | 系数范数 `cn`、(2.9) `eq29` |
+| `Sec2Blackwell.lean` | (2.11)–(2.12) 与值间隙 `blackwell_poly` |
+| `Sec2Pair.lean` | 位置策略对的克莱姆表示 (2.8) `PairData.cramer_fixed`；符号稳定 `ev_same_sign` |
+| `Sec2Expand.lean` | 二阶展开 (2.4) `expand2`；系数提取 `coeffs_zero`, `coeffs_le` |
+| `Sec2Game.lean` | Theorem 2.1 确定性部分 `Game.thm21_det`；带 ψ 与 (2.13)–(2.15) 的 `Game.thm21_ext` |
+| `Lemma22.lean` | Lemma 2.2 `lemma22` |
+| `Lemma23.lean` | Lemma 2.3 `lemma23`（按论文原证明） |
+| `Pathwise.lean` | Theorem 2.1 收尾的路径论证（(2.16)–(2.17)）`pathwise_guarantee` |
+| `Value.lean` | 对局 `Game.Play`；Theorem 2.1“G 就是值”（两个方向）`Game.value_eq_G` |
+| `Theorem11Full.lean` | 算法端到端：输出 = {G ≥ 0} `Game.theorem11_full` |
+| `MainTheorem.lean` | **总定理** `Game.main_theorem`：G 是值，且算法对任何博弈都结束、输出恰好是 {G ≥ 0} |
 
 ## 没有形式化的部分
 
-- 第 2 节：Theorem 2.1 的概率部分（Lemma 2.2、2.3、val = G）和 (2.8)–(2.12) 的行列式系数界。在 `theorem11_correct` 里作为前提出现。已做大规模精确数值核对（见 `服务与合作/论文数值抽查_随机均值博弈_20261126`）。
-- 第 4.3 节复杂度（节点计数、位长、图灵机模型）。
+- 第 4.3 节运行时间（节点计数、位长、图灵机模型），即 Theorem 1.1 的“准多项式时间”。
+- “任何一对行为策略都会产生一个满足 `Game.Play` 的随机过程”（Ionescu–Tulcea，Mathlib 有）。
+- 由“几乎必然 liminf ≥ G∞ 且 E G∞ ≥ G(起点)”得到 “E[liminf] ≥ G(起点)” 的积分一步。
 
 ## 建模约定
 
