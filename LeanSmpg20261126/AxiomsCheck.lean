@@ -71,3 +71,10 @@ import LeanSmpg20261126
 #print axioms SMPG.pathwise_guarantee_ae
 #print axioms SMPG.Game.integral_traj_two
 #print axioms SMPG.Game.condExp_two
+#print axioms SMPG.LRunN.calls
+#print axioms SMPG.LRunN.toLRun
+#print axioms SMPG.Bv_uniform_le
+#print axioms SMPG.down_pass_length
+#print axioms SMPG.up_pass_length
+#print axioms SMPG.calls_bound
+#print axioms SMPG.callF_rec
