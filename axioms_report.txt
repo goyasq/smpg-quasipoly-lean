@@ -127,3 +127,4 @@
 'SMPG.quasi_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.d0_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.calls_quasipoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.Game.theorem11_combined' depends on axioms: [propext, Classical.choice, Quot.sound]

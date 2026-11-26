@@ -91,3 +91,4 @@ import LeanSmpg20261126
 #print axioms SMPG.quasi_bound
 #print axioms SMPG.d0_bound
 #print axioms SMPG.calls_quasipoly
+#print axioms SMPG.Game.theorem11_combined
