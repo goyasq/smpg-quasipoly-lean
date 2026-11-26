@@ -78,3 +78,7 @@
 'SMPG.callF_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.ShrinkN.total_calls' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.ShrinkN.toShrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.Game.val_eq_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.Game.legal_play' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.Game.positional_follow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.Game.EMP_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

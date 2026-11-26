@@ -29,3 +29,5 @@ import LeanSmpg20261126.ValueExact
 import LeanSmpg20261126.Complexity
 import LeanSmpg20261126.CallCount
 import LeanSmpg20261126.TotalCalls
+import LeanSmpg20261126.PlayGeneral
+import LeanSmpg20261126.Behavioral
