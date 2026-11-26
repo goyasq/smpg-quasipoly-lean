@@ -46,3 +46,4 @@
 'SMPG.ev_same_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.Game.theorem11_full' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.Game.fixed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.lemma22' depends on axioms: [propext, Classical.choice, Quot.sound]
