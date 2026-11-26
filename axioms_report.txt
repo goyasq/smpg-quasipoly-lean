@@ -51,3 +51,4 @@
 'SMPG.MDiff.orth' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.MDiff.second_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.MDiff.ae_eventually_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.pathwise_guarantee' depends on axioms: [propext, Classical.choice, Quot.sound]

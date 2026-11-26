@@ -53,3 +53,4 @@ import LeanSmpg20261126
 #print axioms SMPG.MDiff.orth
 #print axioms SMPG.MDiff.second_moment
 #print axioms SMPG.MDiff.ae_eventually_sq
+#print axioms SMPG.pathwise_guarantee
