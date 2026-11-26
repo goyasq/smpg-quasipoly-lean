@@ -19,3 +19,5 @@ import LeanSmpg20261126.Lemma22
 import LeanSmpg20261126.Lemma23
 import LeanSmpg20261126.Pathwise
 import LeanSmpg20261126.Sec2Expand
+import LeanSmpg20261126.Value
+import LeanSmpg20261126.MainTheorem

@@ -58,3 +58,6 @@ import LeanSmpg20261126
 #print axioms SMPG.expand2
 #print axioms SMPG.coeffs_zero
 #print axioms SMPG.coeffs_le
+#print axioms SMPG.Game.value_eq_G
+#print axioms SMPG.Game.gain_unique
+#print axioms SMPG.Game.main_theorem
