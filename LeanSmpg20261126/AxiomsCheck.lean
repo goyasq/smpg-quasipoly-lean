@@ -46,3 +46,5 @@ import LeanSmpg20261126
 #print axioms SMPG.Game.pair_fixed_bound
 #print axioms SMPG.ev_same_sign
 #check @SMPG.Game.thm21_det
+#print axioms SMPG.Game.theorem11_full
+#print axioms SMPG.Game.fixed_bound
