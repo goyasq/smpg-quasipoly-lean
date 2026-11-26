@@ -1,4 +1,4 @@
-# Lean 形式化：随机均值博弈的确定性准多项式算法（正确性部分全文）
+# Lean 形式化：随机均值博弈的确定性准多项式算法（正确性全文 + 复杂度组合核心）
 
 论文：*Turn-Based Stochastic Mean-Payoff Games in Deterministic Quasipolynomial Time*（OpenAI，2026-10-05，openai/math 仓库 preprints/Turn-Based-Stochastic-Mean-Payoff-Games-in-Deterministic-Quasipolynomial-Time-October-5-2026）。
 
@@ -41,13 +41,18 @@ lake env lean LeanSmpg20261126/AxiomsCheck.lean   # 打印每条定理依赖的�
 | `Value.lean` | 对局 `Game.Play`；Theorem 2.1“G 就是值”（两个方向）`Game.value_eq_G` |
 | `Theorem11Full.lean` | 算法端到端：输出 = {G ≥ 0} `Game.theorem11_full` |
 | `Expectation.lean` | 论文 (2.5) 字面形式：从起点 i 出发，Max 保证 E[liminf] ≥ G_i，Min 保证 E[liminf] ≤ G_i（`Game.value_literal`） |
+| `Pathwise2.lean`, `Value2.lean` | 同上，但对局条件只要求几乎处处（`Game.Play2`、`value_eq_G2`） |
+| `PlayExists.lean` | 用 Ionescu–Tulcea（`Kernel.traj`）构造位置策略对的对局 `Game.play_exists` |
+| `ValueExact.lean` | `value_literal2`；**非空洞**：双方按 σ 走时 E[MP] = G_i（`Game.value_exact`） |
+| `Complexity.lean` | Lemma 3.4 推进长度 `down_pass_length`（≤512n）、`up_pass_length`（≤1024n）；递推界 `callF_rec`、`calls_bound` |
+| `CallCount.lean` | 带计数的 Procedure L `LRunN`（`toLRun`）；调用总数 `LRunN.calls`；`Bv_uniform_le` |
+| `TotalCalls.lean` | 整个算法的调用总数 `ShrinkN.total_calls` ≤ 128·d₀·(d₀+1)(1+(d₀+1)(1536n+3))^{6(log₂n+1)} |
 | `MainTheorem.lean` | **总定理** `Game.main_theorem`：G 是值，且算法对任何博弈都结束、输出恰好是 {G ≥ 0} |
 
 ## 没有形式化的部分
 
-- 第 4.3 节运行时间（节点计数、位长、图灵机模型），即 Theorem 1.1 的“准多项式时间”。
-- “任何一对行为策略都会产生一个满足 `Game.Play` 的随机过程”（Ionescu–Tulcea，Mathlib 有）。
-- （已补：`Game.value_literal` 给出论文字面形式 E[liminf 平均] ≥ G_i 和 ≤ G_i。）
+- 每次调用的位运算开销、位长与图灵机模型（§4.3 后半）。调用总次数已形式化（`TotalCalls.lean`）。
+- 一般（依赖历史、带随机）行为策略对应的对局的构造；位置策略对已构造（`PlayExists.lean`）。值作为 sup inf 的形式定义。
 
 ## 建模约定
 
