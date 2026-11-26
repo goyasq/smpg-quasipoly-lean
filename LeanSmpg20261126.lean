@@ -12,3 +12,4 @@ import LeanSmpg20261126.Theorem11
 import LeanSmpg20261126.GameOp
 import LeanSmpg20261126.Sec2Coef
 import LeanSmpg20261126.Sec2Blackwell
+import LeanSmpg20261126.Sec2Pair
