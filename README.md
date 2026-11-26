@@ -40,13 +40,14 @@ lake env lean LeanSmpg20261126/AxiomsCheck.lean   # 打印每条定理依赖的�
 | `Pathwise.lean` | Theorem 2.1 收尾的路径论证（(2.16)–(2.17)）`pathwise_guarantee` |
 | `Value.lean` | 对局 `Game.Play`；Theorem 2.1“G 就是值”（两个方向）`Game.value_eq_G` |
 | `Theorem11Full.lean` | 算法端到端：输出 = {G ≥ 0} `Game.theorem11_full` |
+| `Expectation.lean` | 论文 (2.5) 字面形式：从起点 i 出发，Max 保证 E[liminf] ≥ G_i，Min 保证 E[liminf] ≤ G_i（`Game.value_literal`） |
 | `MainTheorem.lean` | **总定理** `Game.main_theorem`：G 是值，且算法对任何博弈都结束、输出恰好是 {G ≥ 0} |
 
 ## 没有形式化的部分
 
 - 第 4.3 节运行时间（节点计数、位长、图灵机模型），即 Theorem 1.1 的“准多项式时间”。
 - “任何一对行为策略都会产生一个满足 `Game.Play` 的随机过程”（Ionescu–Tulcea，Mathlib 有）。
-- 由“几乎必然 liminf ≥ G∞ 且 E G∞ ≥ G(起点)”得到 “E[liminf] ≥ G(起点)” 的积分一步。
+- （已补：`Game.value_literal` 给出论文字面形式 E[liminf 平均] ≥ G_i 和 ≤ G_i。）
 
 ## 建模约定
 

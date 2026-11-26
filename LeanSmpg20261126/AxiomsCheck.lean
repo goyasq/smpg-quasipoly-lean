@@ -61,3 +61,6 @@ import LeanSmpg20261126
 #print axioms SMPG.Game.value_eq_G
 #print axioms SMPG.Game.gain_unique
 #print axioms SMPG.Game.main_theorem
+#print axioms SMPG.Game.value_literal
+#print axioms SMPG.integral_liminf_ge
+#print axioms SMPG.integral_liminf_le

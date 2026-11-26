@@ -59,3 +59,6 @@
 'SMPG.Game.value_eq_G' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.Game.gain_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.Game.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.Game.value_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.integral_liminf_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.integral_liminf_le' depends on axioms: [propext, Classical.choice, Quot.sound]
