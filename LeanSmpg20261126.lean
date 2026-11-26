@@ -22,3 +22,7 @@ import LeanSmpg20261126.Sec2Expand
 import LeanSmpg20261126.Value
 import LeanSmpg20261126.MainTheorem
 import LeanSmpg20261126.Expectation
+import LeanSmpg20261126.Pathwise2
+import LeanSmpg20261126.Value2
+import LeanSmpg20261126.PlayExists
+import LeanSmpg20261126.ValueExact

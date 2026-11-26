@@ -64,3 +64,10 @@ import LeanSmpg20261126
 #print axioms SMPG.Game.value_literal
 #print axioms SMPG.integral_liminf_ge
 #print axioms SMPG.integral_liminf_le
+#print axioms SMPG.Game.play_exists
+#print axioms SMPG.Game.value_literal2
+#print axioms SMPG.Game.value_exact
+#print axioms SMPG.Game.value_eq_G2
+#print axioms SMPG.pathwise_guarantee_ae
+#print axioms SMPG.Game.integral_traj_two
+#print axioms SMPG.Game.condExp_two
