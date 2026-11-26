@@ -33,3 +33,6 @@ import LeanSmpg20261126
 #print axioms SMPG.final_decision
 #print axioms SMPG.width_drop
 #print axioms SMPG.theorem11_correct
+#print axioms SMPG.DiscMap.exists_fixed
+#print axioms SMPG.Game.toDiscMap
+#print axioms SMPG.Game.scaled

@@ -32,3 +32,6 @@
 'SMPG.final_decision' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.width_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.theorem11_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.DiscMap.exists_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.Game.toDiscMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.Game.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
