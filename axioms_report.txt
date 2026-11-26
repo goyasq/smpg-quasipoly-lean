@@ -52,3 +52,7 @@
 'SMPG.MDiff.second_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.MDiff.ae_eventually_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SMPG.pathwise_guarantee' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.Game.thm21_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.expand2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.coeffs_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SMPG.coeffs_le' depends on axioms: [propext, Classical.choice, Quot.sound]

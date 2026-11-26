@@ -18,3 +18,4 @@ import LeanSmpg20261126.Theorem11Full
 import LeanSmpg20261126.Lemma22
 import LeanSmpg20261126.Lemma23
 import LeanSmpg20261126.Pathwise
+import LeanSmpg20261126.Sec2Expand

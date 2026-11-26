@@ -54,3 +54,7 @@ import LeanSmpg20261126
 #print axioms SMPG.MDiff.second_moment
 #print axioms SMPG.MDiff.ae_eventually_sq
 #print axioms SMPG.pathwise_guarantee
+#print axioms SMPG.Game.thm21_ext
+#print axioms SMPG.expand2
+#print axioms SMPG.coeffs_zero
+#print axioms SMPG.coeffs_le
