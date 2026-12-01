@@ -35,3 +35,5 @@ import LeanSmpg20261126.FinalTheorem
 import LeanSmpg20261126.ExistsRunN
 import LeanSmpg20261126.Quasipoly
 import LeanSmpg20261126.Theorem11Combined
+import LeanSmpg20261126.Mechanics
+import LeanSmpg20261126.Sec2Full

@@ -92,3 +92,9 @@ import LeanSmpg20261126
 #print axioms SMPG.d0_bound
 #print axioms SMPG.calls_quasipoly
 #print axioms SMPG.Game.theorem11_combined
+#print axioms SMPG.stab_dec_le
+#print axioms SMPG.width_iter_stops_le
+#print axioms SMPG.lemma33
+#print axioms SMPG.width_base_evals
+#print axioms SMPG.child_boxes
+#print axioms SMPG.Game.thm21_full

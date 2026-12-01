@@ -2,9 +2,9 @@
 
 论文：*Turn-Based Stochastic Mean-Payoff Games in Deterministic Quasipolynomial Time*（OpenAI，2026-10-05，openai/math 仓库 preprints/Turn-Based-Stochastic-Mean-Payoff-Games-in-Deterministic-Quasipolynomial-Time-October-5-2026）。
 
-2026-11-26 用 AI 辅助完成形式化，本人核对陈述与论文的对应关系；代码由 Lean 编译器逐步检查。Lean 4.37.0-rc1 + Mathlib（见 `lean-toolchain`、`lake-manifest.json`）。
+2026-11-26 用 AI（Claude）完成形式化，2026-12-01 补齐 Lemma 3.3、3.4 的具体次数和 Theorem 2.1 的三个中间结论。代码由 Lean 编译器逐步检查；陈述与论文是否对应也是 AI 对照的，**还没有数学背景的人逐条核对过**。Lean 4.37.0-rc1 + Mathlib（见 `lean-toolchain`、`lake-manifest.json`）。
 
-**English summary.** A Lean 4 + Mathlib formalization of the correctness of the paper's algorithm (Sections 2–4, including the literal value definition over behavioural strategies: `Game.theorem11_literal`) and of the quasipolynomial bound on the number of calls of Procedure L (`Game.theorem11_combined`, `calls_quasipoly`). All theorems depend only on `propext`, `Classical.choice`, `Quot.sound`; no `sorry` (see `axioms_report.txt`). Not formalized: the bit cost of each call / Turing-machine model (second half of §4.3). Written with AI assistance; statement correspondence checked by the author.
+**English summary.** A Lean 4 + Mathlib formalization of the correctness of the paper's algorithm (Sections 2–4, including the literal value definition over behavioural strategies: `Game.theorem11_literal`) and of the quasipolynomial bound on the number of calls of Procedure L (`Game.theorem11_combined`, `calls_quasipoly`). All theorems depend only on `propext`, `Classical.choice`, `Quot.sound`; no `sorry` (see `axioms_report.txt`). Not formalized: the bit cost of each call / Turing-machine model (second half of §4.3). Written with AI assistance. Statement-to-paper correspondence was checked by AI only and has **not yet been reviewed by a mathematician**.
 
 ## 复现
 
@@ -55,6 +55,8 @@ lake env lean LeanSmpg20261126/AxiomsCheck.lean   # 打印每条定理依赖的�
 | `FinalTheorem.lean` | **Theorem 1.1 正确性字面版** `Game.theorem11_literal`：用论文常数运行缩盒循环，运行存在，且输出 A'_i ≥ −8K ⇔ val(i) ≥ 0 |
 | `Theorem11Combined.lean` | **Theorem 1.1 合成一句** `Game.theorem11_combined`：计数版缩盒循环有运行；每个运行输出 = {val ≥ 0}，且调用 L 不超过 2^{12k²+68k+7} 次 |
 | `Quasipoly.lean` | 调用次数 ≤ 2^{12k²+68k+7}，k = log₂(d₀+n+2)+1（`quasi_bound`, `calls_quasipoly`）；输入长度 L 下 d₀ = 8L²+4L+19 足够（`d0_bound`）——即 2^{O((log L)²)} |
+| `Mechanics.lean` | **Lemma 3.3 完整版** `lemma33`：比较原理 + 最多 nD+1 次求值就停 + y ≤ t* ≤ z；**Lemma 3.4** 的子盒都在父盒里且宽度形式合法 `child_boxes`、宽度基础情形最多 522240n+1 次求值 `width_base_evals`（两轮推进 ≤512n、≤1024n 见 `down_pass_length`/`up_pass_length`） |
+| `Sec2Full.lean` | **Theorem 2.1 完整版** `Game.thm21_full`：在 `thm21_ext` 基础上补出 v(u) = G + uψ + O(u²)、σ* 在整个 (0, 1/(2H)] 上取到极值、G_i 是分母绝对值 ≤ A0 的有理数 |
 | `ExistsRunN.lean` | 计数版运行存在 `exists_runN'`、`shrinkN_exists`；`total_calls_exists`（调用次数上界对真实存在的运行成立） |
 
 ## 没有形式化的部分
